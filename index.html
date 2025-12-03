@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Management System - Login</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="login-box">
+            <h1>🍽️ Restaurant Management System</h1>
+            <p class="subtitle">Select Your Role</p>
+            
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="role">Role:</label>
+                    <select id="role" required onchange="updateLoginForm()">
+                        <option value="">-- Select Role --</option>
+                        <option value="admin">🔐 Admin</option>
+                        <option value="manager">👨‍💼 Manager</option>
+                        <option value="table">🍽️ Table/Waiter</option>
+                        <option value="chef">👨‍🍳 Chef</option>
+                        <option value="cashier">💰 Cashier</option>
+                    </select>
+                </div>
+
+                <div class="form-group" id="tableNumberDiv" style="display:none;">
+                    <label for="tableNumber">Table Number:</label>
+                    <input type="number" id="tableNumber" min="1" max="50">
+                </div>
+
+                <div class="form-group" id="usernameDiv" style="display:none;">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" placeholder="Enter username">
+                </div>
+
+                <div class="form-group" id="passwordDiv" style="display:none;">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" placeholder="Enter password">
+                </div>
+
+                <button type="submit" class="btn-login">Login</button>
+            </form>
+
+            <div class="demo-info">
+                <p><strong>Demo Credentials:</strong></p>
+                <p>Admin: admin / admin123</p>
+                <p>Manager: manager / mgr123</p>
+                <p>Chef: chef / chef123</p>
+                <p>Cashier: cashier / cash123</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
