@@ -3,55 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Restaurant Management System - Login</title>
+    <meta name="description" content="RestroHub - Professional Restaurant Management System">
+    <meta name="theme-color" content="#6366f1">
+    <title>RestroHub | Restaurant Management System</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <div class="login-box">
-            <h1>🍽️ Restaurant Management System</h1>
-            <p class="subtitle">Select Your Role</p>
-            
-            <form id="loginForm">
-                <div class="form-group">
-                    <label for="role">Role:</label>
-                    <select id="role" required onchange="updateLoginForm()">
-                        <option value="">-- Select Role --</option>
-                        <option value="admin">🔐 Admin</option>
-                        <option value="manager">👨‍💼 Manager</option>
-                        <option value="table">🍽️ Table/Waiter</option>
-                        <option value="chef">👨‍🍳 Chef</option>
-                        <option value="cashier">💰 Cashier</option>
-                    </select>
-                </div>
-
-                <div class="form-group" id="tableNumberDiv" style="display:none;">
-                    <label for="tableNumber">Table Number:</label>
-                    <input type="number" id="tableNumber" min="1" max="50">
-                </div>
-
-                <div class="form-group" id="usernameDiv" style="display:none;">
-                    <label for="username">Username:</label>
-                    <input type="text" id="username" placeholder="Enter username">
-                </div>
-
-                <div class="form-group" id="passwordDiv" style="display:none;">
-                    <label for="password">Password:</label>
-                    <input type="password" id="password" placeholder="Enter password">
-                </div>
-
-                <button type="submit" class="btn-login">Login</button>
-            </form>
-
-            <div class="demo-info">
-                <p><strong>Demo Credentials:</strong></p>
-                <p>Admin: admin / admin123</p>
-                <p>Manager: manager / mgr123</p>
-                <p>Chef: chef / chef123</p>
-                <p>Cashier: cashier / cash123</p>
+    <header class="site-header">
+        <div class="site-brand">🍽️ RestroHub</div>
+        <nav class="site-nav">
+            <button class="nav-btn" data-route="landing">Home</button>
+            <button class="nav-btn" data-route="admin">Admin</button>
+            <button class="nav-btn" data-route="manager">Manager</button>
+            <button class="nav-btn" data-route="table">Table</button>
+            <button class="nav-btn" data-route="chef">Chef</button>
+            <button class="nav-btn" data-route="cashier">Cashier</button>
+        </nav>
+        <div class="header-actions">
+            <div class="theme-controls">
+                <button id="themeToggle" title="Toggle theme">🌙</button>
+                <input id="accentPicker" type="color" title="Accent color" aria-label="Accent color picker" value="#6366f1">
             </div>
         </div>
-    </div>
+    </header>
+
+    <main id="app" class="app-root">
+        <!-- Views will render here -->
+    </main>
+
+    <footer class="site-footer">&copy; 2024 RestroHub. Professional Restaurant Management System. All Rights Reserved.</footer>
 
     <script src="script.js"></script>
 </body>
